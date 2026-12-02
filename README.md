@@ -8,12 +8,12 @@ A reviewer should not have to scroll a thousand repositories to find that. Start
 
 | Repository | What it proves |
 | --- | --- |
+| [bm25-hybrid-search](https://github.com/Arshadiqball/bm25-hybrid-search) | BM25 and cosine each miss the top result. Reciprocal rank fusion puts the relevant document first. MRR goes from 0.5 to 1 on that question. |
+| [causal-transformer](https://github.com/Arshadiqball/causal-transformer) | Multi-head attention, a causal mask, layer norm, and a residual. A future token cannot change a past position. |
+| [agent-eval-harness](https://github.com/Arshadiqball/agent-eval-harness) | The loop retries a timeout, refuses a bad refund, stops at a step limit, and ignores a command hidden in tool output. |
 | [claimgraph](https://github.com/Arshadiqball/claimgraph) | Every sentence is a claim. A claim without a source span stays unsupported. |
 | [clockrag](https://github.com/Arshadiqball/clockrag) | Answers are dated. Only sources valid on the day you pick are allowed to count. |
-| [contextbudget](https://github.com/Arshadiqball/contextbudget) | A prompt is packed to a token budget, and every dropped span is written on a receipt. |
 | [proofgate](https://github.com/Arshadiqball/proofgate) | A job stays open until the proof lands. No green command, no close. |
-| [rag-evaluation](https://github.com/Arshadiqball/rag-evaluation) | A golden question is a hit only when the expected source id comes back. |
-| [chat-with-pdf](https://github.com/Arshadiqball/chat-with-pdf) | A question over a PDF returns an answer that cites the page it came from. |
 
 These are small Python tools with tests and a written limit. They are not hosted models, and they do not pretend to be. The limit is part of the design.
 
